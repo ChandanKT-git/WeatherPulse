@@ -1,0 +1,116 @@
+.search-section {
+    margin-bottom: var(--space-xl);
+}
+
+.search-form {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: stretch;
+}
+
+.search-input-wrapper {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    font-size: 1.1rem;
+    pointer-events: none;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-sm);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    font-size: var(--font-md);
+    outline: none;
+    transition: all var(--transition-fast);
+}
+
+.search-input:focus {
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+
+.search-input::placeholder {
+    color: var(--text-muted);
+}
+
+.search-btn,
+.geo-btn {
+    flex-shrink: 0;
+}
+
+.geo-error {
+    margin-top: var(--space-sm);
+    color: var(--accent-orange);
+    font-size: var(--font-sm);
+}
+
+/* Save section */
+.save-section {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--border-glass);
+}
+
+.save-dates {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.date-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.date-field label {
+    font-size: var(--font-xs);
+    color: var(--text-secondary);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.date-input {
+    width: 160px;
+}
+
+.save-btn {
+    margin-left: auto;
+}
+
+.save-status {
+    margin-top: var(--space-sm);
+    font-size: var(--font-sm);
+}
+
+@media (max-width: 640px) {
+    .search-form {
+        flex-direction: column;
+    }
+
+    .save-dates {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .date-input {
+        width: 100%;
+    }
+
+    .save-btn {
+        margin-left: 0;
+    }
+}
