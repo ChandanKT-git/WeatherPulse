@@ -1,0 +1,16 @@
+.weather-map {
+    min-height: 300px;
+}
+
+.map-container {
+    width: 100%;
+    height: 280px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Fix leaflet z-index in dark theme */
+.leaflet-container {
+    background: var(--bg-secondary);
+}
