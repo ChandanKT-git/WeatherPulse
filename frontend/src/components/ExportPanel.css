@@ -1,0 +1,47 @@
+.export-panel {
+    margin-top: var(--space-lg);
+}
+
+.export-desc {
+    font-size: var(--font-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-lg);
+}
+
+.export-buttons {
+    display: flex;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.export-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-lg) var(--space-xl);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    min-width: 100px;
+}
+
+.export-btn:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--export-color, var(--accent-blue));
+    box-shadow: 0 0 15px color-mix(in srgb, var(--export-color, var(--accent-blue)) 20%, transparent);
+    transform: translateY(-2px);
+}
+
+.export-icon {
+    font-size: 1.5rem;
+}
+
+.export-label {
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
